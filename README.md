@@ -2,6 +2,11 @@
 
 # ePHP MySQL #
 
+> [!WARNING]
+> **This project is deprecated and archived.**
+>
+> `ephp_mysql` is no longer maintained (along with `ePHP`). Please migrate to **[PinchPi](https://github.com/altenwald/pinchpi)** ([Hex](https://hex.pm/packages/pinchpi)) and `pinchpi_mysqli`.
+
 Copyright (c) 2017-2019 Altenwald Solutions, S.L.
 
 __Authors:__ "Manuel Rubio" ([`manuel@altenwald.com`](mailto:manuel@altenwald.com)).
